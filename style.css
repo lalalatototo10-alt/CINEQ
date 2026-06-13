@@ -1,0 +1,261 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#111;
+  color:white;
+  font-family:Arial,sans-serif;
+  overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+
+  position:fixed;
+
+  top:0;
+  left:0;
+
+  width:100%;
+
+  z-index:999;
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding:20px 50px;
+
+  background:rgba(0,0,0,.7);
+
+  backdrop-filter:blur(10px);
+
+}
+
+.logo{
+
+  font-size:24px;
+
+  font-weight:bold;
+
+}
+
+nav a{
+
+  color:white;
+
+  text-decoration:none;
+
+  margin-left:25px;
+
+}
+
+nav a:hover{
+
+  color:#d7b98a;
+
+}
+
+/* HERO */
+
+.hero{
+
+  height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  text-align:center;
+
+}
+
+.hero-content{
+
+  animation:fadeUp 1.5s ease;
+
+}
+
+.sub-title{
+
+  font-size:12px;
+
+  letter-spacing:3px;
+
+}
+
+.hero h1{
+
+  font-size:90px;
+
+  letter-spacing:8px;
+
+  margin:20px 0;
+
+}
+
+.hero-text{
+
+  line-height:1.8;
+
+  margin-bottom:30px;
+
+}
+
+button{
+
+  border:none;
+
+  cursor:pointer;
+
+  padding:15px 35px;
+
+  border-radius:10px;
+
+  background:#d7b98a;
+
+  margin:10px;
+
+  transition:.3s;
+
+}
+
+button:hover{
+
+  transform:translateY(-5px);
+
+}
+
+/* DETAIL */
+
+.detail-section{
+
+  width:100%;
+
+}
+
+.detail-image{
+
+  display:block;
+
+  width:100%;
+
+  height:auto;
+
+}
+
+/* BOOKING */
+
+.booking{
+
+  text-align:center;
+
+  padding:120px 20px;
+
+}
+
+.booking h2{
+
+  margin-bottom:20px;
+
+}
+
+.booking p{
+
+  margin-bottom:30px;
+
+}
+
+/* FOOTER */
+
+footer{
+
+  text-align:center;
+
+  padding:40px;
+
+}
+
+/* SCROLL EFFECT */
+
+.fade{
+
+  opacity:0;
+
+  transform:translateY(50px);
+
+  transition:1s;
+
+}
+
+.fade.show{
+
+  opacity:1;
+
+  transform:translateY(0);
+
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+
+  from{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+  }
+
+  to{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+  }
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+  nav{
+
+    display:none;
+
+  }
+
+  .hero h1{
+
+    font-size:56px;
+
+  }
+
+  .hero-text{
+
+    font-size:16px;
+
+  }
+
+  button{
+
+    width:220px;
+
+  }
+
+}
